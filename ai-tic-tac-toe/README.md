@@ -1,20 +1,24 @@
 # AI Tic-Tac-Toe
 
-Play tic-tac-toe against an AI opponent that explains its strategic thinking after each move. Features multiple difficulty levels and color themes.
+Play against an AI that explains its strategy.
+
+**[Live Demo](https://awesome-ai-apps-ai-tic-tac-toe.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-tic-tac-toe
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar and start playing.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

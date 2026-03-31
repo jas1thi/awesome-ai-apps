@@ -1,20 +1,24 @@
 # AI Study Buddy
 
-An interactive Socratic tutor for AI/ML topics featuring quizzes, flashcards, coding challenges, and progress tracking with visual analytics.
+Interactive Socratic AI tutor with quizzes and code challenges.
+
+**[Live Demo](https://awesome-ai-apps-ai-study-buddy.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-study-buddy
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, pick a topic, and start learning through interactive dialogue.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, Plotly
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

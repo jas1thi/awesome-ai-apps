@@ -1,20 +1,24 @@
 # AI Finance Agent
 
-Natural language stock analysis powered by real YFinance market data and GPT-4o. Ask questions about any stock and get data-backed answers with interactive charts.
+Real-time stock analysis with live market data.
+
+**[Live Demo](https://awesome-ai-apps-ai-finance-agent.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-finance-agent
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar and start asking about stocks, sectors, or market trends.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, YFinance, Plotly, Pandas
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

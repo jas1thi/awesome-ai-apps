@@ -1,20 +1,24 @@
-# RAG Chat Docs
+# RAG Chat with Docs
 
-Upload documents (PDF, DOCX, TXT, CSV), build a vector knowledge base with ChromaDB, and chat with your files using retrieval-augmented generation.
+Production RAG with ChromaDB, multi-format, citations.
+
+**[Live Demo](https://awesome-ai-apps-rag-chat-docs.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd rag-chat-docs
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, upload your documents, and start asking questions.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, ChromaDB, PyPDF2, python-docx
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

@@ -1,20 +1,24 @@
 # AI Meme Generator
 
-Describe a situation and the AI creates the perfect meme. Uses GPT-4o for witty captions and DALL-E 3 for image generation.
+AI-generated meme text and DALL-E images.
+
+**[Live Demo](https://awesome-ai-apps-ai-meme-generator.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-meme-generator
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, describe a funny situation, and generate your meme.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, DALL-E 3, Pillow
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

@@ -1,20 +1,24 @@
 # AI Portfolio Generator
 
-Generates a polished, deployable portfolio website from your profile information in one click. Outputs clean HTML/CSS that you can host anywhere.
+Generates a deployable portfolio website in one click.
+
+**[Live Demo](https://awesome-ai-apps-ai-portfolio-generator.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-portfolio-generator
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, fill in your profile details, and generate your portfolio site.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

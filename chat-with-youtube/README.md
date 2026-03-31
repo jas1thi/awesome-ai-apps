@@ -1,20 +1,24 @@
 # Chat with YouTube
 
-Paste any YouTube video URL and ask questions about its content. Uses the video transcript and GPT-4o to provide accurate answers.
+Chat with any YouTube video using its transcript.
+
+**[Live Demo](https://awesome-ai-apps-chat-with-youtube.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd chat-with-youtube
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, paste a YouTube URL, and start chatting about the video.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, YouTube Transcript API
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

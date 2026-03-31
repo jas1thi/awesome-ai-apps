@@ -1,20 +1,24 @@
 # Company Research Team
 
-Multi-agent system where five specialized AI agents (Culture Scout, Tech Stack Analyst, Interview Intel, News & Strategy, Team Coordinator) research a company and produce a unified pre-interview briefing.
+5 AI agents research a company before your interview.
+
+**[Live Demo](https://awesome-ai-apps-company-research-team.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd company-research-team
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, type a company name, and let the agents build your briefing document.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, Multi-Agent Architecture
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

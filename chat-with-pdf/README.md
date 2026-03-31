@@ -1,20 +1,24 @@
 # Chat with PDF
 
-Upload one or more PDFs and have a conversation with their contents using a simple in-memory RAG pipeline. No external vector database required.
+Upload PDFs and chat using in-memory RAG.
+
+**[Live Demo](https://awesome-ai-apps-chat-with-pdf.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd chat-with-pdf
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, upload your PDFs, and start asking questions.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, PyPDF2, NumPy
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).

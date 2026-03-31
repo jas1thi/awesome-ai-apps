@@ -1,20 +1,24 @@
 # AI Web Scraper
 
-Enter a URL and describe what data you want -- the AI intelligently extracts structured data from any webpage and returns it as a clean table.
+Extract structured data from any URL with natural language.
+
+**[Live Demo](https://awesome-ai-apps-ai-web-scraper.streamlit.app)**
+
+![Screenshot](screenshot.png)
 
 ## Quick Start
 
 ```bash
+cd ai-web-scraper
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Enter your API key in the sidebar, provide a URL and describe the data you need.
+Enter your [OpenRouter](https://openrouter.ai/) API key in the sidebar to start using the app. One key gives you access to Claude, GPT, Gemini, and 200+ models.
 
-## Tech Stack
+## Tech
 
-- Streamlit, OpenAI GPT-4o, BeautifulSoup, Pandas
+- **Frontend:** Streamlit
+- **LLM:** OpenRouter (Claude Sonnet, GPT-4o, Gemini, and more)
 
-## Screenshot
-
-![screenshot](screenshot.png)
+Part of [awesome-ai-apps](https://github.com/jas1thi/awesome-ai-apps) — 19 AI-powered apps built by [Jaswanthi Boyapati](https://github.com/jas1thi).
