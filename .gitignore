@@ -1,0 +1,53 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+credentials.json
+secrets.json
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+
+# App data (generated at runtime)
+*/research_history/
+*/research_outputs/
+*/interview_history/
+*/match_history/
+*/podcast_outputs/
+*/trip_plans/
+*/briefings/
+*/review_history/
+*/meme_gallery/
+*/flashcard_decks/
+*/progress_data/
+
+# Claude
+.claude/
+.claude.json
