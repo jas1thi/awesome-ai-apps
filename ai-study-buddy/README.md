@@ -2,7 +2,7 @@
 
 Interactive Socratic AI tutor with quizzes and code challenges.
 
-**[Live Demo](https://awesome-ai-apps-ai-study-buddy.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-study-buddyapp-nkdjvi.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

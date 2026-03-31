@@ -2,7 +2,7 @@
 
 AI-generated meme text and DALL-E images.
 
-**[Live Demo](https://awesome-ai-apps-ai-meme-generator.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-meme-generatorapp-9o4huk.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

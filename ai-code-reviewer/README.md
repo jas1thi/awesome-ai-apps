@@ -2,7 +2,7 @@
 
 5 specialized agents review code from every angle.
 
-**[Live Demo](https://awesome-ai-apps-ai-code-reviewer.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-code-reviewerapp-zjflh9.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

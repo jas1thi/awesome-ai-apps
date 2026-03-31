@@ -2,7 +2,7 @@
 
 Multi-agent technical interview simulator.
 
-**[Live Demo](https://awesome-ai-apps-ai-interview-coach.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-interview-coachapp-y8jhi3.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

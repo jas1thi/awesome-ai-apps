@@ -2,7 +2,7 @@
 
 Converts articles into podcast audio with AI voices.
 
-**[Live Demo](https://awesome-ai-apps-blog-to-podcast.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-blog-to-podcastapp-8nrxx3.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

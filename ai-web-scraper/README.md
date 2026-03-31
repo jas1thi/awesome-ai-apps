@@ -2,7 +2,7 @@
 
 Extract structured data from any URL with natural language.
 
-**[Live Demo](https://awesome-ai-apps-ai-web-scraper.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-web-scraperapp-jmzlsu.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

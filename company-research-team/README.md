@@ -2,7 +2,7 @@
 
 5 AI agents research a company before your interview.
 
-**[Live Demo](https://awesome-ai-apps-company-research-team.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-company-research-teamapp-s0bpva.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

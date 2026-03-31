@@ -2,7 +2,7 @@
 
 Production RAG with ChromaDB, multi-format, citations.
 
-**[Live Demo](https://awesome-ai-apps-rag-chat-docs.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-rag-chat-docsapp-jisbtm.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

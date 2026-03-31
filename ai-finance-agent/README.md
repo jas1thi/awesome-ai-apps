@@ -2,7 +2,7 @@
 
 Real-time stock analysis with live market data.
 
-**[Live Demo](https://awesome-ai-apps-ai-finance-agent.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-finance-agentapp-sdsy18.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

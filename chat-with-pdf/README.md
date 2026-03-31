@@ -2,7 +2,7 @@
 
 Upload PDFs and chat using in-memory RAG.
 
-**[Live Demo](https://awesome-ai-apps-chat-with-pdf.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-chat-with-pdfapp-vbqzgd.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

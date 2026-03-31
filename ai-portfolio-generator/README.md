@@ -2,7 +2,7 @@
 
 Generates a deployable portfolio website in one click.
 
-**[Live Demo](https://awesome-ai-apps-ai-portfolio-generator.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-portfolio-generatorapp-vbbsqe.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

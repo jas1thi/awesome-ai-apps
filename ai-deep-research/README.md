@@ -2,7 +2,7 @@
 
 Two-agent pipeline for comprehensive research reports.
 
-**[Live Demo](https://awesome-ai-apps-ai-deep-research.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-deep-researchapp-g9jf05.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

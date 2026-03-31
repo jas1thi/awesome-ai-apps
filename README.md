@@ -31,50 +31,50 @@ Every app is deployed and running. Click any link to try it out.
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **AutoResearch Hub** | [Try it](https://awesome-ai-apps-autoresearch-hub.streamlit.app) | Autonomous research loop — generates, self-critiques, improves, keeps/discards, and repeats. Inspired by Karpathy's autoresearch pattern. |
-| **AI Deep Research** | [Try it](https://awesome-ai-apps-ai-deep-research.streamlit.app) | Two-agent pipeline: Research Agent investigates sub-questions, Writer Agent synthesizes a polished report with confidence scoring. |
-| **Chat with PDF** | [Try it](https://awesome-ai-apps-chat-with-pdf.streamlit.app) | Full RAG pipeline — upload PDFs, chunk, embed, retrieve via cosine similarity, chat with source attribution. No external DB needed. |
-| **RAG Chat with Docs** | [Try it](https://awesome-ai-apps-rag-chat-docs.streamlit.app) | Production RAG with ChromaDB vector store. Supports PDF, DOCX, TXT, CSV. Three search modes: similarity, hybrid, MMR. Citation mode. |
-| **Chat with YouTube** | [Try it](https://awesome-ai-apps-chat-with-youtube.streamlit.app) | Fetches any YouTube video's transcript and lets you have a conversation with the content. Quick actions: summarize, quiz, study notes. |
+| **AutoResearch Hub** | [Try it](https://6u4s9yhg4xyityt5nwvpmc.streamlit.app/) | Autonomous research loop — generates, self-critiques, improves, keeps/discards, and repeats. Inspired by Karpathy's autoresearch pattern. |
+| **AI Deep Research** | [Try it](https://jas1thi-awesome-ai-apps-ai-deep-researchapp-g9jf05.streamlit.app/) | Two-agent pipeline: Research Agent investigates sub-questions, Writer Agent synthesizes a polished report with confidence scoring. |
+| **Chat with PDF** | [Try it](https://jas1thi-awesome-ai-apps-chat-with-pdfapp-vbqzgd.streamlit.app/) | Full RAG pipeline — upload PDFs, chunk, embed, retrieve via cosine similarity, chat with source attribution. No external DB needed. |
+| **RAG Chat with Docs** | [Try it](https://jas1thi-awesome-ai-apps-rag-chat-docsapp-jisbtm.streamlit.app/) | Production RAG with ChromaDB vector store. Supports PDF, DOCX, TXT, CSV. Three search modes: similarity, hybrid, MMR. Citation mode. |
+| **Chat with YouTube** | [Try it](https://jas1thi-awesome-ai-apps-chat-with-youtubeapp-3qasjz.streamlit.app/) | Fetches any YouTube video's transcript and lets you have a conversation with the content. Quick actions: summarize, quiz, study notes. |
 
 ### Career & Professional
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **AI Interview Coach** | [Try it](https://awesome-ai-apps-ai-interview-coach.streamlit.app) | Multi-agent interview simulator — Interviewer Agent asks company-specific questions across 4 rounds (behavioral, ML, coding, system design). Evaluator Agent scores each answer. |
-| **Resume-Job Matcher** | [Try it](https://awesome-ai-apps-resume-job-matcher.streamlit.app) | Paste a job description, get a fit score across 5 dimensions, gap analysis, tailored resume bullets, personalized cover letter, and application strategy. |
-| **Company Research Team** | [Try it](https://awesome-ai-apps-company-research-team.streamlit.app) | 5 specialized AI agents research a company: Culture Scout, Tech Stack Analyst, Interview Intel, News & Strategy, plus a Coordinator that produces a unified briefing. |
-| **AI Salary Coach** | [Try it](https://awesome-ai-apps-ai-salary-coach.streamlit.app) | Salary research with percentile ranges, offer analyzer, 6 negotiation script templates, and a chat-based negotiation simulator where AI plays the recruiter. |
-| **AI Portfolio Generator** | [Try it](https://awesome-ai-apps-ai-portfolio-generator.streamlit.app) | Generates a complete, responsive portfolio website as a single HTML file. Three templates, AI-enhanced descriptions, live preview, one-click download. |
+| **AI Interview Coach** | [Try it](https://jas1thi-awesome-ai-apps-ai-interview-coachapp-y8jhi3.streamlit.app/) | Multi-agent interview simulator — Interviewer Agent asks company-specific questions across 4 rounds (behavioral, ML, coding, system design). Evaluator Agent scores each answer. |
+| **Resume-Job Matcher** | [Try it](https://jas1thi-awesome-ai-apps-resume-job-matcherapp-mkhfdh.streamlit.app/) | Paste a job description, get a fit score across 5 dimensions, gap analysis, tailored resume bullets, personalized cover letter, and application strategy. |
+| **Company Research Team** | [Try it](https://jas1thi-awesome-ai-apps-company-research-teamapp-s0bpva.streamlit.app/) | 5 specialized AI agents research a company: Culture Scout, Tech Stack Analyst, Interview Intel, News & Strategy, plus a Coordinator that produces a unified briefing. |
+| **AI Salary Coach** | [Try it](https://jas1thi-awesome-ai-apps-ai-salary-coachapp-vu8v4i.streamlit.app/) | Salary research with percentile ranges, offer analyzer, 6 negotiation script templates, and a chat-based negotiation simulator where AI plays the recruiter. |
+| **AI Portfolio Generator** | [Try it](https://jas1thi-awesome-ai-apps-ai-portfolio-generatorapp-vbbsqe.streamlit.app/) | Generates a complete, responsive portfolio website as a single HTML file. Three templates, AI-enhanced descriptions, live preview, one-click download. |
 
 ### Education & Learning
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **AI Study Buddy** | [Try it](https://awesome-ai-apps-ai-study-buddy.streamlit.app) | Interactive AI tutor with 5 modes: Quiz, Socratic Tutor (never gives answers, only guides), Flashcards, PyTorch Code Challenges, and a Progress Dashboard with mastery tracking. |
-| **Paper to Flashcards** | [Try it](https://awesome-ai-apps-paper-to-flashcards.streamlit.app) | Converts ML research papers into spaced-repetition flashcard decks. 15 pre-loaded landmark papers. 6 card types (concept, math, code, interview). Anki-compatible CSV export. |
+| **AI Study Buddy** | [Try it](https://jas1thi-awesome-ai-apps-ai-study-buddyapp-nkdjvi.streamlit.app/) | Interactive AI tutor with 5 modes: Quiz, Socratic Tutor (never gives answers, only guides), Flashcards, PyTorch Code Challenges, and a Progress Dashboard with mastery tracking. |
+| **Paper to Flashcards** | [Try it](https://jas1thi-awesome-ai-apps-paper-to-flashcardsapp-dv24s0.streamlit.app/) | Converts ML research papers into spaced-repetition flashcard decks. 15 pre-loaded landmark papers. 6 card types (concept, math, code, interview). Anki-compatible CSV export. |
 
 ### Finance & Data
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **AI Finance Agent** | [Try it](https://awesome-ai-apps-ai-finance-agent.streamlit.app) | Real-time stock analysis — fetches live data via YFinance, renders Plotly candlestick charts, and generates AI-powered bull/bear analysis. Portfolio analyzer with correlation heatmaps. |
-| **AI Web Scraper** | [Try it](https://awesome-ai-apps-ai-web-scraper.streamlit.app) | Describe what data you want in plain English, point it at any URL, and the AI extracts structured data. Batch scraping, CSV/JSON export. |
+| **AI Finance Agent** | [Try it](https://jas1thi-awesome-ai-apps-ai-finance-agentapp-sdsy18.streamlit.app/) | Real-time stock analysis — fetches live data via YFinance, renders Plotly candlestick charts, and generates AI-powered bull/bear analysis. Portfolio analyzer with correlation heatmaps. |
+| **AI Web Scraper** | [Try it](https://jas1thi-awesome-ai-apps-ai-web-scraperapp-jmzlsu.streamlit.app/) | Describe what data you want in plain English, point it at any URL, and the AI extracts structured data. Batch scraping, CSV/JSON export. |
 
 ### Creative & Generative
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **Blog to Podcast** | [Try it](https://awesome-ai-apps-blog-to-podcast.streamlit.app) | Converts articles into podcast audio. 4 styles (solo host, two hosts, interview, TL;DR). URL scraping or paste text. OpenAI TTS with 6 voices. |
-| **AI Meme Generator** | [Try it](https://awesome-ai-apps-ai-meme-generator.streamlit.app) | Describe a situation — AI generates the meme text and DALL-E 3 creates the image. Pillow overlays text. 6 humor styles. Gallery of past memes. |
-| **AI Travel Planner** | [Try it](https://awesome-ai-apps-ai-travel-planner.streamlit.app) | 3-agent team: Destination Expert, Itinerary Planner, Budget Analyst. Day-by-day itineraries, budget breakdowns, packing lists, local phrases. |
+| **Blog to Podcast** | [Try it](https://jas1thi-awesome-ai-apps-blog-to-podcastapp-8nrxx3.streamlit.app/) | Converts articles into podcast audio. 4 styles (solo host, two hosts, interview, TL;DR). URL scraping or paste text. OpenAI TTS with 6 voices. |
+| **AI Meme Generator** | [Try it](https://jas1thi-awesome-ai-apps-ai-meme-generatorapp-9o4huk.streamlit.app/) | Describe a situation — AI generates the meme text and DALL-E 3 creates the image. Pillow overlays text. 6 humor styles. Gallery of past memes. |
+| **AI Travel Planner** | [Try it](https://jas1thi-awesome-ai-apps-ai-travel-plannerapp-rzadnc.streamlit.app/) | 3-agent team: Destination Expert, Itinerary Planner, Budget Analyst. Day-by-day itineraries, budget breakdowns, packing lists, local phrases. |
 
 ### Developer Tools
 
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
-| **AI Code Reviewer** | [Try it](https://awesome-ai-apps-ai-code-reviewer.streamlit.app) | 5 specialized review agents: Bug Hunter, Security Auditor, Performance Optimizer, Clean Code Reviewer, Coordinator. Quality grade A-F. Auto-generates fixes and tests. |
-| **AI Tic-Tac-Toe** | [Try it](https://awesome-ai-apps-ai-tic-tac-toe.streamlit.app) | Play against an AI that explains its strategic thinking in real-time. 4 difficulty levels including minimax with alpha-beta pruning. |
+| **AI Code Reviewer** | [Try it](https://jas1thi-awesome-ai-apps-ai-code-reviewerapp-zjflh9.streamlit.app/) | 5 specialized review agents: Bug Hunter, Security Auditor, Performance Optimizer, Clean Code Reviewer, Coordinator. Quality grade A-F. Auto-generates fixes and tests. |
+| **AI Tic-Tac-Toe** | [Try it](https://jas1thi-awesome-ai-apps-ai-tic-tac-toeapp-35xmsq.streamlit.app/) | Play against an AI that explains its strategic thinking in real-time. 4 difficulty levels including minimax with alpha-beta pruning. |
 
 ---
 

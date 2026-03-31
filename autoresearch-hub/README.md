@@ -2,7 +2,7 @@
 
 Autonomous research loop that self-critiques and improves.
 
-**[Live Demo](https://awesome-ai-apps-autoresearch-hub.streamlit.app)**
+**[Live Demo](https://6u4s9yhg4xyityt5nwvpmc.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

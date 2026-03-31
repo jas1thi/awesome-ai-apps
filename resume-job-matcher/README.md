@@ -2,7 +2,7 @@
 
 Job fit analysis with tailored resume and cover letter.
 
-**[Live Demo](https://awesome-ai-apps-resume-job-matcher.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-resume-job-matcherapp-mkhfdh.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

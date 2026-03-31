@@ -2,7 +2,7 @@
 
 Play against an AI that explains its strategy.
 
-**[Live Demo](https://awesome-ai-apps-ai-tic-tac-toe.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-tic-tac-toeapp-35xmsq.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

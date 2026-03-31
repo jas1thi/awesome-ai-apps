@@ -2,7 +2,7 @@
 
 Salary research, negotiation scripts, and offer analysis.
 
-**[Live Demo](https://awesome-ai-apps-ai-salary-coach.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-salary-coachapp-vu8v4i.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

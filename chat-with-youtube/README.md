@@ -2,7 +2,7 @@
 
 Chat with any YouTube video using its transcript.
 
-**[Live Demo](https://awesome-ai-apps-chat-with-youtube.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-chat-with-youtubeapp-3qasjz.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

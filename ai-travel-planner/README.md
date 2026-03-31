@@ -2,7 +2,7 @@
 
 3-agent team creates detailed trip itineraries.
 
-**[Live Demo](https://awesome-ai-apps-ai-travel-planner.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-ai-travel-plannerapp-rzadnc.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 

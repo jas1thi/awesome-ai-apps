@@ -2,7 +2,7 @@
 
 ML papers to spaced-repetition flashcard decks.
 
-**[Live Demo](https://awesome-ai-apps-paper-to-flashcards.streamlit.app)**
+**[Live Demo](https://jas1thi-awesome-ai-apps-paper-to-flashcardsapp-dv24s0.streamlit.app/)**
 
 ![Screenshot](screenshot.png)
 
