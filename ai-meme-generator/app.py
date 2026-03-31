@@ -25,7 +25,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+# shared_theme.py is in the same directory
 from shared_theme import inject_theme, app_header
 
 inject_theme()

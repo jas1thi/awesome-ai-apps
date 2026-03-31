@@ -5,7 +5,7 @@ import json
 from openai import OpenAI
 import plotly.graph_objects as go
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+# shared_theme.py is in the same directory
 from shared_theme import inject_theme, app_header
 
 # ---------------------------------------------------------------------------

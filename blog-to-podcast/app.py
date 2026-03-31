@@ -14,7 +14,7 @@ from pathlib import Path
 import requests
 import streamlit as st
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+# shared_theme.py is in the same directory
 from shared_theme import inject_theme, app_header
 from bs4 import BeautifulSoup
 from markdownify import markdownify as md
