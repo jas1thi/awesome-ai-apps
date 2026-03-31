@@ -1,5 +1,7 @@
 # AutoResearch Hub
 
+
+![Screenshot](screenshot.png)
 An autonomous AI research tool inspired by [Karpathy's autoresearch](https://github.com/karpathy/autoresearch) loop pattern and [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps).
 
 ## The Concept

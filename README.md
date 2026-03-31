@@ -32,6 +32,27 @@ All apps share a unified pastel UI theme and are built on top of OpenAI's GPT-4o
 
 ---
 
+## Screenshots
+
+| | | |
+|:---:|:---:|:---:|
+| ![AutoResearch Hub](autoresearch-hub/screenshot.png) | ![AI Deep Research](ai-deep-research/screenshot.png) | ![Company Research Team](company-research-team/screenshot.png) |
+| **AutoResearch Hub** | **AI Deep Research** | **Company Research Team** |
+| ![AI Interview Coach](ai-interview-coach/screenshot.png) | ![Resume-Job Matcher](resume-job-matcher/screenshot.png) | ![AI Salary Coach](ai-salary-coach/screenshot.png) |
+| **AI Interview Coach** | **Resume-Job Matcher** | **AI Salary Coach** |
+| ![AI Study Buddy](ai-study-buddy/screenshot.png) | ![Paper to Flashcards](paper-to-flashcards/screenshot.png) | ![Chat with PDF](chat-with-pdf/screenshot.png) |
+| **AI Study Buddy** | **Paper to Flashcards** | **Chat with PDF** |
+| ![AI Finance Agent](ai-finance-agent/screenshot.png) | ![Chat with YouTube](chat-with-youtube/screenshot.png) | ![RAG Chat](rag-chat-docs/screenshot.png) |
+| **AI Finance Agent** | **Chat with YouTube** | **RAG Chat with Docs** |
+| ![Blog to Podcast](blog-to-podcast/screenshot.png) | ![AI Web Scraper](ai-web-scraper/screenshot.png) | ![AI Code Reviewer](ai-code-reviewer/screenshot.png) |
+| **Blog to Podcast** | **AI Web Scraper** | **AI Code Reviewer** |
+| ![AI Meme Generator](ai-meme-generator/screenshot.png) | ![AI Travel Planner](ai-travel-planner/screenshot.png) | ![AI Tic-Tac-Toe](ai-tic-tac-toe/screenshot.png) |
+| **AI Meme Generator** | **AI Travel Planner** | **AI Tic-Tac-Toe** |
+| ![AI Portfolio Generator](ai-portfolio-generator/screenshot.png) | | |
+| **AI Portfolio Generator** | | |
+
+---
+
 ## Quick Start
 
 **Prerequisites:** Python 3.10+, an [OpenAI API key](https://platform.openai.com/api-keys) (or [OpenRouter](https://openrouter.ai/) key depending on the app).
