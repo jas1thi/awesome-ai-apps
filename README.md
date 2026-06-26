@@ -66,6 +66,7 @@ Every app is deployed and running. Click any link to try it out.
 | App | Live Demo | What It Does |
 |-----|-----------|-------------|
 | **Blog to Podcast** | [Try it](https://jas1thi-awesome-ai-apps-blog-to-podcastapp-8nrxx3.streamlit.app/) | Converts articles into podcast audio. 4 styles (solo host, two hosts, interview, TL;DR). URL scraping or paste text. OpenAI TTS with 6 voices. |
+[Auferet](https://auferet.com) - AI game master with persistent memory for your characters and uploaded lore; solo or multiplayer, with 5e and Pathfinder 2e modes.
 | **AI Meme Generator** | [Try it](https://jas1thi-awesome-ai-apps-ai-meme-generatorapp-9o4huk.streamlit.app/) | Describe a situation — AI generates the meme text and DALL-E 3 creates the image. Pillow overlays text. 6 humor styles. Gallery of past memes. |
 | **AI Travel Planner** | [Try it](https://jas1thi-awesome-ai-apps-ai-travel-plannerapp-rzadnc.streamlit.app/) | 3-agent team: Destination Expert, Itinerary Planner, Budget Analyst. Day-by-day itineraries, budget breakdowns, packing lists, local phrases. |
 
